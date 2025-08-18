@@ -1,0 +1,12 @@
+Key Highlights of the Project:
+
+-- Average customer onboarding for Annual plan are 105 days
+-- 307 out of 1000 customers churned with a 30.7% Churn Rate
+-- 92 customers churned after Free plan with a ~9% Churn Rate
+-- 55% customers choose basic monthly plan after their initial free trial.
+-- 0 customers downgraded from Annual to Basic plan
+-- 546 customers upgraded from Free to Basic plan
+
+You can visit my LinkedIn to view the full project presentation covering everything from Introduction, Plans, Code snippets and Outside the box questions.
+
+-- LinkedIn Post Link: https://www.linkedin.com/posts/rafi1745_sql-business-case-study-activity-7363206130967220224-O3Jc?utm_source=social_share_send&utm_medium=member_desktop_web&rcm=ACoAADr0pfsBXRRyrrdpd7ckt8Q9cB5ycAQrw4E
